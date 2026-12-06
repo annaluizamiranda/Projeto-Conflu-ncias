@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Apresentação digital interativa — A História Afrocentrada do Brasil. Projeto Confluências.">
+<meta name="theme-color" content="#1a0b04">
+<title>Projeto Confluências — A História Afrocentrada do Brasil</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ CARREGAMENTO INICIAL ============ -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__inner">
+    <span class="loader__brand">Projeto Confluências</span>
+    <div class="loader__bar"><i id="loaderFill"></i></div>
+    <span class="loader__pct" id="loaderPct">0%</span>
+  </div>
+</div>
+
+<!-- ============ BANDA DECORATIVA (identidade do slide) ============ -->
+<svg class="tribal" width="44" height="100%" aria-hidden="true" focusable="false">
+  <defs>
+    <pattern id="tribalTile" width="44" height="176" patternUnits="userSpaceOnUse">
+      <rect x="1.5" y="1.5" width="41" height="41" fill="none" stroke="#e0b13c" stroke-width="2.5"/>
+      <path d="M11 12 H33 L22 34 Z" fill="#cf3b2c"/>
+      <rect x="1.5" y="45.5" width="41" height="41" fill="none" stroke="#cf3b2c" stroke-width="2.5"/>
+      <path d="M22 55 a8.5 8.5 0 1 1 -8.5 8.5 a4.5 4.5 0 1 0 4.5 -4.5" fill="none" stroke="#f0c000" stroke-width="3"/>
+      <rect x="1.5" y="89.5" width="41" height="41" fill="none" stroke="#2f9e5f" stroke-width="2.5"/>
+      <rect x="10.5" y="98.5" width="23" height="23" fill="none" stroke="#cf3b2c" stroke-width="3"/>
+      <rect x="17" y="105" width="10" height="10" fill="#f0c000"/>
+      <rect x="1.5" y="133.5" width="41" height="41" fill="none" stroke="#e0b13c" stroke-width="2.5"/>
+      <path d="M9 145 H35 M9 153 H35 M9 161 H35" stroke="#2f9e5f" stroke-width="3.5"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#tribalTile)"/>
+</svg>
+
+<!-- ============ BARRA SUPERIOR ============ -->
+<header class="topbar">
+  <a class="brand" href="#capa" data-goto="0">
+    <span class="brand__mark">PC</span>
+    <span class="brand__text">
+      <b>Projeto Confluências</b>
+      <i>A História Afrocentrada do Brasil</i>
+    </span>
+  </a>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">
+    <span class="menu-btn__label">Menu</span>
+    <span class="menu-btn__bars" aria-hidden="true"><i></i><i></i><i></i></span>
+  </button>
+</header>
+
+<div class="progressbar" aria-hidden="true"><i id="progressFill"></i></div>
+
+<!-- ============ INDICADOR LATERAL ============ -->
+<nav class="dots" id="dots" aria-label="Navegação entre páginas"></nav>
+
+<!-- ============ NUMERAÇÃO + CONTROLES ============ -->
+<div class="counter" aria-live="polite">
+  <span class="counter__cur" id="counterCur">01</span>
+  <span class="counter__sep"></span>
+  <span class="counter__tot" id="counterTot">06</span>
+</div>
+
+<div class="controls">
+  <button class="ctrl" id="prevBtn" aria-label="Página anterior">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M12 5l-6 6M12 5l6 6"/></svg>
+  </button>
+  <button class="ctrl" id="nextBtn" aria-label="Próxima página">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M12 19l6-6M12 19l-6-6"/></svg>
+  </button>
+</div>
+
+<div class="hint" id="hint" aria-hidden="true">
+  <span class="hint__mouse"><i></i></span>
+  <span class="hint__txt">Role para avançar</span>
+</div>
+
+<!-- ============ APRESENTAÇÃO ============ -->
+<main class="deck" id="deck">
+
+  <!-- ---------- 01 · CAPA ---------- -->
+  <section class="slide slide--cover" id="capa" data-label="Capa" data-nav="Capa">
+    <div class="cover__media" data-parallax="0.03">
+      <img src="assets/img/slide-01.jpg" alt="" fetchpriority="high">
+      <span class="cover__veil"></span>
+    </div>
+    <div class="slide__inner">
+      <div class="cover__body">
+        <p class="eyebrow" data-anim>Projeto Confluências</p>
+        <h1 class="cover__title" data-anim>
+          <span>A História</span>
+          <span>Afrocentrada</span>
+          <span>do Brasil</span>
+        </h1>
+        <span class="rule" data-anim></span>
+        <p class="cover__lead" data-anim>
+          O Projeto Querino é um podcast jornalístico criado por Tiago Rogero
+          para olhar para a História do Brasil por uma perspectiva afrocentrada.
+        </p>
+        <ul class="cover__meta" data-anim>
+          <li><b>21</b> slides</li>
+          <li><b>9</b> episódios</li>
+          <li>Apresentação digital</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- 02 · INTRODUÇÃO ---------- -->
+  <section class="slide" id="introducao" data-label="Introdução" data-nav="Introdução">
+    <div class="slide__inner">
+      <div class="grid grid--split">
+        <div class="col col--text">
+          <p class="eyebrow" data-anim>02 — Introdução</p>
+          <h2 class="h2" data-anim>O que é a história afrocentrada?</h2>
+          <span class="rule" data-anim></span>
+          <p class="lead" data-anim>
+            É uma forma de estudar a história do Brasil dando destaque à participação,
+            à cultura, à resistência e às conquistas da população africana e afro-brasileira.
+          </p>
+          <p class="body" data-anim>
+            É importante porque, durante muito tempo, a história dos negros no Brasil
+            foi apresentada principalmente pelo ponto de vista da escravidão.
+            Porém, a população negra possui uma história muito mais ampla.
+          </p>
+          <div class="tags" data-anim>
+            <span>Participação</span><span>Cultura</span>
+            <span>Resistência</span><span>Conquistas</span>
+          </div>
+        </div>
+        <figure class="col col--media" data-anim data-parallax="0.02">
+          <img src="assets/img/slide-02.jpg" alt="Ilustração histórica apresentada no slide de abertura">
+          <figcaption>Imagem de abertura do material original</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- 03 · OBJETIVOS ---------- -->
+  <section class="slide" id="objetivos" data-label="Objetivos" data-nav="Objetivos">
+    <div class="slide__inner">
+      <div class="grid grid--split">
+        <div class="col col--text">
+          <p class="eyebrow" data-anim>03 — Objetivos</p>
+          <h2 class="h2" data-anim>Um olhar afrocentrado sobre a história do Brasil</h2>
+          <span class="rule" data-anim></span>
+
+          <div class="goal" data-anim>
+            <span class="goal__tag">Objetivo geral</span>
+            <p>Olhar para a História do Brasil por uma perspectiva afrocentrada.</p>
+          </div>
+
+          <span class="sub" data-anim>Objetivos específicos</span>
+          <ul class="checklist" data-anim>
+            <li>Questionar os interesses das elites, sem medo de apontar responsabilidades.</li>
+            <li>Mostrar como marcas desse passado continuam presentes na sociedade brasileira.</li>
+            <li>Recuperar histórias e intelectuais que ficaram pouco conhecidas.</li>
+            <li>Dar voz a pessoas negras e a outros grupos colonizados na narrativa histórica.</li>
+          </ul>
+        </div>
+
+        <div class="col col--stack">
+          <figure class="portrait" data-anim data-parallax="0.025">
+            <img src="assets/img/slide-05.jpg" alt="Tiago Rogero, criador do Projeto Querino">
+            <figcaption>
+              <b>Tiago Rogero</b>
+              <i>Criador do Projeto Querino</i>
+            </figcaption>
+          </figure>
+          <div class="logo-card" data-anim>
+            <img src="assets/img/slide-03.jpg" alt="Logotipo do Projeto Querino">
+            <p>O podcast que dá nome ao projeto homenageia o intelectual negro
+               <b>Manuel Raimundo Querino</b>.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- 04 · DESENVOLVIMENTO ---------- -->
+  <section class="slide" id="desenvolvimento" data-label="Desenvolvimento" data-nav="Desenvolvimento">
+    <div class="slide__inner">
+      <header class="head">
+        <p class="eyebrow" data-anim>04 — Desenvolvimento</p>
+        <h2 class="h2" data-anim>Os episódios que estruturam o projeto</h2>
+        <span class="rule" data-anim></span>
+      </header>
+
+      <div class="cards" data-anim>
+        <article class="card">
+          <div class="card__img"><img src="assets/img/slide-06.jpg" alt="Registro fotográfico do episódio 1"></div>
+          <div class="card__body">
+            <span class="card__num">Episódio 1</span>
+            <h3>A Grande Aposta</h3>
+            <p>A escravidão no centro da formação econômica e política do Brasil.</p>
+            <blockquote>“Não existe uma história do Brasil sem o povo negro.”
+              <cite>— Januário Garcia</cite></blockquote>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__img"><img src="assets/img/slide-07.jpg" alt="Registro do episódio 2"></div>
+          <div class="card__body">
+            <span class="card__num">Episódio 2</span>
+            <h3>O Pecado Original</h3>
+            <p>Como essa estrutura continuou funcionando e enriquecendo determinadas pessoas. Corrupção sistêmica.</p>
+            <blockquote>“Na empresa Brasil, o trabalho é negro e o lucro é branco.”
+              <cite>— Tiago Rogero</cite></blockquote>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__img"><img src="assets/img/slide-10.jpg" alt="Chiquinha Gonzaga, episódio 3"></div>
+          <div class="card__body">
+            <span class="card__num">Episódio 3</span>
+            <h3>Choro e Chuva</h3>
+            <p>Como a população negra foi fundamental para construir a música brasileira.</p>
+            <blockquote>“O que existe de melhor na nossa música veio da negritude.”
+              <cite>— Tiago Rogero</cite></blockquote>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__img"><img src="assets/img/slide-13.jpg" alt="Manuel Raimundo Querino, episódio 4"></div>
+          <div class="card__body">
+            <span class="card__num">Episódio 4</span>
+            <h3>O Colono Preto</h3>
+            <p>Como a população negra produziu conhecimento e buscou ocupar espaços na educação.</p>
+            <blockquote>“Professor, jornalista, artista e abolicionista, escreveu <i>O colono preto</i> em 1918.”
+              <cite>— Manuel Raimundo Querino</cite></blockquote>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- 05 · FERRAMENTAS E CONHECIMENTOS ---------- -->
+  <section class="slide" id="ferramentas" data-label="Ferramentas e conhecimentos" data-nav="Ferramentas e conhecimentos">
+    <div class="slide__inner">
+      <header class="head head--row">
+        <div>
+          <p class="eyebrow" data-anim>05 — Ferramentas e conhecimentos</p>
+          <h2 class="h2" data-anim>Método jornalístico e temas abordados</h2>
+          <span class="rule" data-anim></span>
+        </div>
+        <p class="head__lead" data-anim>
+          Um podcast jornalístico organizado em episódios temáticos, apoiado em
+          fontes históricas registradas no material original.
+        </p>
+      </header>
+
+      <div class="tags tags--sources" data-anim>
+        <span>Lei Áurea · 1888</span>
+        <span>Lei do Ventre Livre</span>
+        <span>Cartas de alforria</span>
+        <span><i>O colono preto</i> · 1918</span>
+        <span>Lei de Cotas · 2012</span>
+        <span>A Redenção de Cam</span>
+      </div>
+
+      <div class="cards cards--five" data-anim>
+        <article class="card card--sm">
+          <div class="card__img"><img src="assets/img/slide-15.jpg" alt="Trabalho doméstico, episódio 5"></div>
+          <div class="card__body">
+            <span class="card__num">Episódio 5</span>
+            <h3>Os Piores Patrões</h3>
+            <p>O trabalho doméstico herdou desigualdades da escravidão e as trabalhadoras negras lutaram por direitos.</p>
+          </div>
+        </article>
+
+        <article class="card card--sm">
+          <div class="card__img"><img src="assets/img/slide-17.jpg" alt="Religiões afro-brasileiras, episódio 6"></div>
+          <div class="card__body">
+            <span class="card__num">Episódio 6</span>
+            <h3>A Cor dos Faraós</h3>
+            <p>Como a população negra preservou suas religiões e culturas, mesmo diante da perseguição.</p>
+          </div>
+        </article>
+
+        <article class="card card--sm">
+          <div class="card__img"><img src="assets/img/slide-20.jpg" alt="Saúde e cuidado, episódio 7"></div>
+          <div class="card__body">
+            <span class="card__num">Episódio 7</span>
+            <h3>Salve-se Quem Puder</h3>
+            <p>Desigualdades na saúde e a produção de formas de cuidado e conhecimento.</p>
+          </div>
+        </article>
+
+        <article class="card card--sm">
+          <div class="card__img"><img src="assets/img/slide-22.jpg" alt="Lei Áurea, episódio 8"></div>
+          <div class="card__body">
+            <span class="card__num">Episódio 8</span>
+            <h3>Democracia</h3>
+            <p>A luta pela liberdade e por cidadania e direitos depois da abolição.</p>
+          </div>
+        </article>
+
+        <article class="card card--sm">
+          <div class="card__img"><img src="assets/img/slide-23.jpg" alt="Episódio extra Água e Fogo"></div>
+          <div class="card__body">
+            <span class="card__num">Extra</span>
+            <h3>Água e Fogo</h3>
+            <p>“Quem teve sua história contada e quem foi deixado de fora?”</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- 06 · RESULTADOS E CONCLUSÃO ---------- -->
+  <section class="slide slide--end" id="conclusao" data-label="Resultados e conclusão" data-nav="Resultados e conclusão">
+    <div class="slide__inner">
+      <div class="grid grid--split">
+        <div class="col col--text">
+          <p class="eyebrow" data-anim>06 — Resultados e conclusão</p>
+          <h2 class="h2" data-anim>Considerações finais</h2>
+          <span class="rule" data-anim></span>
+          <p class="body" data-anim>
+            Tiago Rogero comenta que, durante sua formação, não teve contato com muitas
+            histórias sobre a população negra e suas contribuições para a construção do Brasil.
+          </p>
+          <p class="body" data-anim>
+            Ao mostrar a História pelo olhar de pessoas negras e de outros grupos que
+            foram colonizados, o projeto questiona uma narrativa que durante muito tempo
+            deu mais destaque aos colonizadores e às elites.
+          </p>
+          <div class="statement" data-anim>
+            <p>Abolição inconclusa! Enquanto o racismo continuar existindo, a democracia
+               brasileira ainda terá desafios para garantir igualdade e cidadania para todos.</p>
+          </div>
+        </div>
+
+        <div class="col col--stack col--thanks">
+          <figure class="thanks__media" data-anim data-parallax="0.03">
+            <img src="assets/img/slide-24.jpg" alt="Encerramento do material original">
+          </figure>
+          <div class="thanks" data-anim>
+            <span class="thanks__word">Obrigado</span>
+            <span class="thanks__sub">Projeto Confluências · A História Afrocentrada do Brasil</span>
+            <button class="btn" id="restartBtn" data-goto="0">
+              Reiniciar apresentação
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6M4 4v5h5"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ MENU ============ -->
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Navegação da apresentação" hidden>
+  <div class="menu__head">
+    <span class="menu__brand">Projeto Confluências</span>
+    <button class="menu__close" id="menuClose" aria-label="Fechar menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <nav class="menu__list" id="menuList"></nav>
+  <p class="footer">Conteúdo extraído do material original · HTML5 · CSS3 · JavaScript</p>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

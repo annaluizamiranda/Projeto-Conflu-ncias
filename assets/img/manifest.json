@@ -1,0 +1,218 @@
+﻿[
+    {
+        "file":  "slide-01.jpg",
+        "key":  "p01_3024x1701_0",
+        "page":  1,
+        "w":  3024,
+        "h":  1701,
+        "photo":  true,
+        "bytes":  301721
+    },
+    {
+        "file":  "slide-02.jpg",
+        "key":  "p02_680x451_1",
+        "page":  2,
+        "w":  680,
+        "h":  451,
+        "photo":  true,
+        "bytes":  56988
+    },
+    {
+        "file":  "slide-03.jpg",
+        "key":  "p03_1404x2048_2",
+        "page":  3,
+        "w":  1404,
+        "h":  2048,
+        "photo":  true,
+        "bytes":  80545
+    },
+    {
+        "file":  "slide-04.jpg",
+        "key":  "p04_1208x1416_3",
+        "page":  4,
+        "w":  1208,
+        "h":  1416,
+        "photo":  true,
+        "bytes":  202763
+    },
+    {
+        "file":  "slide-05.jpg",
+        "key":  "p04_699x820_4",
+        "page":  4,
+        "w":  699,
+        "h":  820,
+        "photo":  true,
+        "bytes":  46363
+    },
+    {
+        "file":  "slide-06.jpg",
+        "key":  "p05_1370x1002_5",
+        "page":  5,
+        "w":  1370,
+        "h":  1002,
+        "photo":  true,
+        "bytes":  249343
+    },
+    {
+        "file":  "slide-07.jpg",
+        "key":  "p06_468x452_6",
+        "page":  6,
+        "w":  468,
+        "h":  452,
+        "photo":  true,
+        "bytes":  27250
+    },
+    {
+        "file":  "slide-08.jpg",
+        "key":  "p07_398x502_7",
+        "page":  7,
+        "w":  398,
+        "h":  502,
+        "photo":  true,
+        "bytes":  13395
+    },
+    {
+        "file":  "slide-09.png",
+        "key":  "p07_150x220_8",
+        "page":  7,
+        "w":  150,
+        "h":  220,
+        "photo":  false,
+        "bytes":  62948
+    },
+    {
+        "file":  "slide-10.jpg",
+        "key":  "p08_447x447_9",
+        "page":  8,
+        "w":  447,
+        "h":  447,
+        "photo":  true,
+        "bytes":  35744
+    },
+    {
+        "file":  "slide-11.jpg",
+        "key":  "p08_447x447_10",
+        "page":  8,
+        "w":  447,
+        "h":  447,
+        "photo":  true,
+        "bytes":  24051
+    },
+    {
+        "file":  "slide-12.jpg",
+        "key":  "p09_700x438_11",
+        "page":  9,
+        "w":  700,
+        "h":  438,
+        "photo":  true,
+        "bytes":  47653
+    },
+    {
+        "file":  "slide-13.jpg",
+        "key":  "p10_493x621_12",
+        "page":  10,
+        "w":  493,
+        "h":  621,
+        "photo":  true,
+        "bytes":  47075
+    },
+    {
+        "file":  "slide-14.jpg",
+        "key":  "p11_451x679_13",
+        "page":  11,
+        "w":  451,
+        "h":  679,
+        "photo":  true,
+        "bytes":  96768
+    },
+    {
+        "file":  "slide-15.jpg",
+        "key":  "p12_1229x820_14",
+        "page":  12,
+        "w":  1229,
+        "h":  820,
+        "photo":  true,
+        "bytes":  110975
+    },
+    {
+        "file":  "slide-16.jpg",
+        "key":  "p13_399x501_15",
+        "page":  13,
+        "w":  399,
+        "h":  501,
+        "photo":  true,
+        "bytes":  21987
+    },
+    {
+        "file":  "slide-17.jpg",
+        "key":  "p14_1672x941_16",
+        "page":  14,
+        "w":  1672,
+        "h":  941,
+        "photo":  true,
+        "bytes":  199349
+    },
+    {
+        "file":  "slide-18.jpg",
+        "key":  "p15_826x1790_17",
+        "page":  15,
+        "w":  826,
+        "h":  1790,
+        "photo":  true,
+        "bytes":  204758
+    },
+    {
+        "file":  "slide-19.jpg",
+        "key":  "p16_888x1080_18",
+        "page":  16,
+        "w":  888,
+        "h":  1080,
+        "photo":  true,
+        "bytes":  157822
+    },
+    {
+        "file":  "slide-20.jpg",
+        "key":  "p17_1171x659_19",
+        "page":  17,
+        "w":  1171,
+        "h":  659,
+        "photo":  true,
+        "bytes":  148464
+    },
+    {
+        "file":  "slide-21.jpg",
+        "key":  "p18_1671x941_20",
+        "page":  18,
+        "w":  1671,
+        "h":  941,
+        "photo":  true,
+        "bytes":  164242
+    },
+    {
+        "file":  "slide-22.jpg",
+        "key":  "p19_643x476_21",
+        "page":  19,
+        "w":  643,
+        "h":  476,
+        "photo":  true,
+        "bytes":  57342
+    },
+    {
+        "file":  "slide-23.jpg",
+        "key":  "p20_1350x760_22",
+        "page":  20,
+        "w":  1350,
+        "h":  760,
+        "photo":  true,
+        "bytes":  62760
+    },
+    {
+        "file":  "slide-24.jpg",
+        "key":  "p21_1536x1024_23",
+        "page":  21,
+        "w":  1536,
+        "h":  1024,
+        "photo":  true,
+        "bytes":  138952
+    }
+]
